@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/mnuNuevo"
+        android:icon="@drawable/ic_add"
+        android:orderInCategory="101"
+        android:title="Nuevo"
+        app:showAsAction="ifRoom"></item>
+    <item
+        android:id="@+id/mnuBuscar"
+        android:icon="@drawable/ic_search"
+        android:orderInCategory="102"
+        android:title="Buscar"
+        app:showAsAction="ifRoom"></item>
+    <item
+        android:id="@+id/mnuSetting"
+        android:icon="@drawable/ic_settings"
+        android:orderInCategory="103"
+        android:title="Config"
+        app:showAsAction="never"></item>
+
+</menu>
